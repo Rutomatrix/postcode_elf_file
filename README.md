@@ -1,5 +1,9 @@
 # Pico Setup & ELF Flashing Guide
 
+## Connections:
+- Connect a customized 3 pin cable in HAT 1 and the other end should be connectd in the RPI's 18,20,22 pins.
+- Center pin is a GND and it should be connectd in 20th pin
+
 ## Step 1: Switch to Root User
 sudo su -
 
